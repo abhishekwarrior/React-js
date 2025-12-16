@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function addition()
+        {
+            let a=45;
+            let b=67;
+            document.write("The sum of a and b is: "+(a+b));
+
+        }
+        addition();
+
+        function substracton(a,b)
+        {
+            document.write("<br>the substraction of a and b is : "+(a-b));
+        }
+        substracton(90,45);
+
+        function multiplication(a,b)
+        {
+            return a*b;
+        }
+        let result=multiplication(7,8);
+        document.write("<br>the multiplication is: "+result);
+
+        function swapping(a,b)
+        {
+            document.write("<br>before swapping a is: "+a+" b is: "+b);
+            let temp=a;
+            a=b;
+            b=temp;
+            document.write("<br>after swapping a is: "+a+" b is: "+b);
+        }
+        swapping(34,67);
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=function(a,b)
+        {
+            return (a+b);
+
+        }
+        var result = a(54,21);
+        alert("result of addition is: "+result);
+        
+
+    
+      let b = function(r)
+      {
+          return (3.14*r*r);
+
+      }
+      var result = b(54);
+      document.write("area if circle is: "+result);
+
+
+      let area=(side)=>
+      {
+        return (side*side);
+      }
+      var result = area(5);
+      document.write("area of square is: "+result);
+
+
+      let swap=(a,b)=>
+      {
+        document.write("<br>before swapping of a and b "+a+" "+b);
+        let temp;
+        temp=a;
+        a=b;
+        b=temp;
+        document.write("<br>after swapping of a and b "+a+" "+b);
+
+
+      }
+      swap(45,88);
+
+      let si=(s,r,t)=>
+      {
+        let result=(s*r*t/100);
+        document.writeln("<br>SI is: "+result);
+        
+      }
+      si(5,9,9);
+
+
+
+    </script>
+</body>
+</html>

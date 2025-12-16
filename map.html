@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // map is visite every elementy of array
+        let arr=[1,2,3,4,5,6,7,8,9];
+        arr.map((no)=>document.write(no+"<br>"));
+
+        let square=(no)=>
+    {
+        return no*no;
+    }
+    let result=arr.map((a)=>square(a))
+    document.write(result);
+
+    document.write("<br> code for number cubes"+"<br>")
+    let numbes=[1,2,3,4,5,6,7,8,9,10]
+    let cube=(no)=>
+    {
+        return no*no*no;
+    }
+    let cubes=numbes.map((b)=>cube(b))
+    document.write(cubes);
+
+   
+
+    </script>
+</body>
+</html>

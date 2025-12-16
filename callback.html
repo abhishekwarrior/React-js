@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function greetuser(name,show)
+        {
+            document.write("Welcome dear "+name);
+            show();
+        }
+        let show=()=>
+        {
+            document.write("<br> This is the example of callback function");
+        }
+        greetuser("abhishek",show);
+
+        let addition=(a,b,display)=>
+        {
+            document.write("<br>result of addition is: "+(a+b));
+            display();
+        }
+        addition(21,21,()=>
+    {
+        document.write("  shortcut for callback");
+    })
+    </script>
+</body>
+</html>
