@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let arr = [1,2,3,4,5,6]
+
+        let result= arr.reduce((sum,no)=>{
+            return sum+no;
+        },0)
+        document.write("sum of array: "+result);
+        
+        let cart = [{"name":"laptop","price":650000,"qty":4},
+                   {"name":"mouse","price":4588,"qty":12}];
+
+                   let bill = cart.reduce((totalbill,prod)=>{
+                    return totalbill+prod.price*prod.qty;
+                   },0);
+                   document.write("<br>total bill: "+bill);
+
+    </script>
+</body>
+</html>
