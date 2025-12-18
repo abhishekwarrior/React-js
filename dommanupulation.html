@@ -7,11 +7,40 @@
 </head>
 <body>
     <h1 id="header">Hello abhishek</h1>
+    <h2 id="h2">Hello Abhishek this <b>is the inner</b> test example</h2>
     <script>
         let element = document.getElementById("header")
         element.style.color="red";
         element.style.backgroundColor="yellow";
         element.style.fontSize="50px";
+        document.write("<br>")
+
+
+        let ele=document.getElementById("h2");
+        document.write(ele.innerText+"<br>");
+        document.writeln(ele.innerHTML);
+
+        ele.innerHTML = "<i>this is example of innerText</i>"
+
+
+    </script>
+
+    
+        Enter no.1: <input type="number" id="no1"><br>
+        Enter no.2: <input type="number" id="no2"><br>
+        <button onclick="addition()">addition</button>
+    
+    <P id="RESULT"></P>
+
+    <script>
+        let addition=()=>{
+            let a = parseInt(document.getElementById("no1").value);
+            let b = parseInt(document.getElementById("no2").value);
+          //  alert("addition: "+(a+b));
+            let c=a+b;
+            Document.getElementById("RESULT").innerText="result of addition: "+c;
+        }
+        
     </script>
 </body>
 </html>
