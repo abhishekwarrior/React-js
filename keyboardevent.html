@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    Enter name: <input type="text" onkeypress="counter()">
+    Enter age: <input type="text" onkeyup="alert('you relesed the kry')">
+    <p id="result"></p>
+    <script>
+        let count=0;
+        let counter=()=>{
+            count++;
+            document.getElementById("result").innerText="you enter no of char as: "+count;
+        }
+
+    </script>
+</body>
+</html>

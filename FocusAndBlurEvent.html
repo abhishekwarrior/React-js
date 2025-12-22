@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    Enter name: <input type="text" onfocus="setfocus()" id="color" onblur="setblur()">
+    <script>
+        let setfocus=()=>
+    {
+        let name=document.getElementById("color").value;
+        color.style.color="red";
+        color.style.backgroundColor = "yellow";
+
+    }
+        let setblur=()=>
+    {
+        let name=document.getElementById("color").value;
+        color.style.color="";
+        color.style.backgroundColor="";
+    }
+    </script>
+</body>
+</html>

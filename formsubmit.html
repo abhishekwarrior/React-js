@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onSubmit="registration()">
+        Name: <input type="text" id="name"><br>
+        select course: <select id="course">
+            <option>select course</option>
+            <option value="java">java</option>
+            <option value="python">python</option>
+            <option value="data sciece">data science</option>
+        </select>
+        <input type="submit" value="register">
+    </form>
+    <Script>
+        let registration=()=>
+    {
+        let name=document.getElementById("name").value;
+        let course=document.getElementById("course").value;
+        alert(`hello dear ${name} you selected the course as ${course}`)
+    }
+
+    </Script>
+</body>
+</html>

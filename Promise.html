@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // promise examplw and its syntax
+
+        // let mypromise = new Promise((resolve,reject)=>{
+        //     let success = true;
+        //     if(success)
+        // {
+        //     resolve("task done!")
+        // }
+        // else
+        // {
+        //     reject("task faild!")
+        // }
+        // }); 
+
+        // mypromise
+        // .then((res)=>{
+        //     alert(res);
+        // })
+        // .catch((error)=>{
+        //     alert(error)
+        // })
+
+
+        // example
+        console.log("1.start to prepare food...!")
+        let mypromise = new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                console.log("2.wait for 2 seconds...!")
+                resolve("task done...")
+            },2000)
+
+        });
+        mypromise
+        .then((res)=>{
+            console.log(res);
+            console.log("3.your food is ready... enjoy your food...!")
+        })
+        .catch((error)=>{
+            alert("error in operation...")
+        })
+
+
+    </script>
+</body>
+</html>
